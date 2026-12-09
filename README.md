@@ -19,24 +19,32 @@ Ao abrir a página, o `app.js` busca o `jogos.json` com `fetch`. O botão só é
 
 ## Diagrama
 
-```mermaid
-flowchart LR
-    U[Usuário] -->|abre a página| P[index.html + styles.css]
-    P --> J[app.js]
-    J -->|fetch| D[(jogos.json)]
-    U -->|clica em sortear| J
-    J -->|mostra o jogo sorteado| P
-```
+![Diagrama de arquitetura do sortie-game-site](docs/arquitetura.svg)
 
 ## Linguagens e tecnologias
 
-| Tipo | Item |
-| --- | --- |
-| Linguagem | HTML |
-| Linguagem | CSS |
-| Linguagem | JavaScript (sem frameworks) |
-| Dados | JSON |
-| Hospedagem | GitHub Pages |
+<table>
+  <tr>
+    <td align="center"><b>Front-end</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white" alt="HTML5">
+      <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white" alt="CSS3">
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=white" alt="JavaScript">
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>Dados</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/JSON-000000?style=flat&logo=json&logoColor=white" alt="JSON">
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>Hospedagem</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/GitHub_Pages-222222?style=flat&logo=githubpages&logoColor=white" alt="GitHub Pages">
+    </td>
+  </tr>
+</table>
 
 ## Como executar
 
